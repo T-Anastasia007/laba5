@@ -1,0 +1,16 @@
+C:\labs\laba5\laba5\bin\Debug\laba5.exe.config
+C:\labs\laba5\laba5\bin\Debug\laba5.exe
+C:\labs\laba5\laba5\bin\Debug\laba5.pdb
+C:\labs\laba5\laba5\obj\Debug\laba5.csproj.AssemblyReference.cache
+C:\labs\laba5\laba5\obj\Debug\MainWindow.g.cs
+C:\labs\laba5\laba5\obj\Debug\App.g.cs
+C:\labs\laba5\laba5\obj\Debug\laba5_MarkupCompile.cache
+C:\labs\laba5\laba5\obj\Debug\laba5_MarkupCompile.lref
+C:\labs\laba5\laba5\obj\Debug\MainWindow.baml
+C:\labs\laba5\laba5\obj\Debug\laba5.g.resources
+C:\labs\laba5\laba5\obj\Debug\laba5.Properties.Resources.resources
+C:\labs\laba5\laba5\obj\Debug\laba5.csproj.GenerateResource.cache
+C:\labs\laba5\laba5\obj\Debug\laba5.csproj.CoreCompileInputs.cache
+C:\labs\laba5\laba5\obj\Debug\laba5.exe
+C:\labs\laba5\laba5\obj\Debug\laba5.pdb
+C:\labs\laba5\laba5\obj\Debug\laba5.exe.config
