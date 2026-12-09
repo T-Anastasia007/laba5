@@ -1,0 +1,9 @@
+V:\laba5\ViewModel\bin\Debug\ViewModel.dll
+V:\laba5\ViewModel\bin\Debug\ViewModel.pdb
+V:\laba5\ViewModel\bin\Debug\Model.dll
+V:\laba5\ViewModel\bin\Debug\Model.pdb
+V:\laba5\ViewModel\obj\Debug\ViewModel.csproj.AssemblyReference.cache
+V:\laba5\ViewModel\obj\Debug\ViewModel.csproj.CoreCompileInputs.cache
+V:\laba5\ViewModel\obj\Debug\ViewModel.csproj.Up2Date
+V:\laba5\ViewModel\obj\Debug\ViewModel.dll
+V:\laba5\ViewModel\obj\Debug\ViewModel.pdb

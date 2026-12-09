@@ -1,0 +1,6 @@
+V:\laba5\Model\bin\Debug\Model.dll
+V:\laba5\Model\bin\Debug\Model.pdb
+V:\laba5\Model\obj\Debug\Student_Model.csproj.AssemblyReference.cache
+V:\laba5\Model\obj\Debug\Student_Model.csproj.CoreCompileInputs.cache
+V:\laba5\Model\obj\Debug\Model.dll
+V:\laba5\Model\obj\Debug\Model.pdb
