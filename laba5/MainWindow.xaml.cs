@@ -12,7 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
-
+using ViewModel;
 namespace laba5
 {
     /// <summary>
@@ -20,17 +20,13 @@ namespace laba5
     /// </summary>
     public partial class MainWindow : Window
     {
+        StudentViewModel studentViewModel;
+
         public MainWindow()
         {
             InitializeComponent();
-        }
-        private void AddStudent_Click(object sender, RoutedEventArgs e)
-        {
-            
-        }
-        private void DeleteStudent_Click(object sender, RoutedEventArgs e)
-        {
-
+            studentViewModel = new StudentViewModel();
+            this.DataContext = studentViewModel;
         }
     }
 }

@@ -1,9 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.37216.2 d17.14
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12224.181 stable
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "laba5", "laba5\laba5.csproj", "{12256ABF-5BA3-417C-87FD-79904E454250}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "View", "laba5\View.csproj", "{12256ABF-5BA3-417C-87FD-79904E454250}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Student_Model", "Model\Student_Model.csproj", "{32550E78-6C62-4153-BF69-02ECE4E781DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ViewModel", "ViewModel\ViewModel.csproj", "{52478064-CE45-4718-8DE1-0F7DC3C8E30E}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +19,14 @@ Global
 		{12256ABF-5BA3-417C-87FD-79904E454250}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{12256ABF-5BA3-417C-87FD-79904E454250}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{12256ABF-5BA3-417C-87FD-79904E454250}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32550E78-6C62-4153-BF69-02ECE4E781DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32550E78-6C62-4153-BF69-02ECE4E781DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32550E78-6C62-4153-BF69-02ECE4E781DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32550E78-6C62-4153-BF69-02ECE4E781DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52478064-CE45-4718-8DE1-0F7DC3C8E30E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52478064-CE45-4718-8DE1-0F7DC3C8E30E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52478064-CE45-4718-8DE1-0F7DC3C8E30E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52478064-CE45-4718-8DE1-0F7DC3C8E30E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
